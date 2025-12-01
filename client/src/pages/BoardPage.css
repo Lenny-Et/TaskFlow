@@ -1,0 +1,122 @@
+.board-page {
+  height: calc(100vh - 56px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.board-topbar {
+  padding: 20px 24px 12px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+.back-btn {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  padding: 5px 12px;
+  border-radius: 6px;
+  transition: var(--t);
+}
+
+.back-btn:hover { color: var(--text); border-color: var(--text-muted); }
+
+.board-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.board-desc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* Kanban columns scroll area */
+.columns-container {
+  display: flex;
+  gap: 14px;
+  padding: 20px 24px;
+  overflow-x: auto;
+  flex: 1;
+  align-items: flex-start;
+  scrollbar-width: thin;
+}
+
+/* Add column */
+.add-col-wrap {
+  flex-shrink: 0;
+  width: 260px;
+}
+
+.btn-add-col {
+  background: rgba(255,255,255,0.04);
+  border: 1px dashed var(--border);
+  color: var(--text-muted);
+  border-radius: var(--radius);
+  width: 100%;
+  padding: 12px;
+  font-size: 0.875rem;
+  transition: var(--t);
+}
+
+.btn-add-col:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.add-col-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+}
+
+.add-col-form input {
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  padding: 8px 10px;
+  font-size: 0.875rem;
+  outline: none;
+}
+
+.add-col-form input:focus { border-color: var(--accent); }
+
+.add-col-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.add-col-actions button {
+  flex: 1;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  padding: 7px;
+  transition: var(--t);
+}
+
+.btn-add-col-confirm {
+  background: var(--accent);
+  color: #0f0f0f;
+  font-weight: 600;
+}
+
+.btn-add-col-confirm:hover { background: #bfff96; }
+
+.add-col-actions button:last-child {
+  background: var(--bg-3);
+  color: var(--text-muted);
+  border: 1px solid var(--border) !important;
+}
