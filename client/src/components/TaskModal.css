@@ -1,0 +1,84 @@
+.task-modal {
+  max-width: 500px;
+}
+
+.task-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.task-modal-header h2 {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: color var(--t);
+}
+
+.modal-close:hover { color: var(--text); }
+
+.task-modal .field {
+  margin-bottom: 14px;
+}
+
+.task-modal .field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.task-modal .field input,
+.task-modal .field textarea,
+.task-modal .field select {
+  width: 100%;
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  padding: 9px 12px;
+  font-size: 0.875rem;
+  outline: none;
+  resize: vertical;
+  transition: border-color var(--t);
+}
+
+.task-modal .field input:focus,
+.task-modal .field textarea:focus,
+.task-modal .field select:focus {
+  border-color: var(--accent);
+}
+
+.task-modal .field select option {
+  background: var(--bg-3);
+}
+
+.task-modal-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.btn-danger {
+  background: rgba(255,107,107,0.12);
+  border: 1px solid rgba(255,107,107,0.3);
+  color: var(--danger);
+  border-radius: 8px;
+  font-size: 0.875rem;
+  padding: 9px 16px;
+  transition: var(--t);
+}
+
+.btn-danger:hover {
+  background: rgba(255,107,107,0.22);
+}
